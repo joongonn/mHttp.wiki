@@ -16,8 +16,8 @@ The `RouteTable` is basically a table of function pointers into the application 
         ......
         public RouteTable(params Endpoint[] endpoints) { ...
 ```
-
-The `Endpoint` is simply a POCO defined as:
+#### Endpoint
+The `Endpoint` is defined as:
 ```csharp
     public class Endpoint
     {
@@ -35,3 +35,13 @@ The `Endpoint` is simply a POCO defined as:
         }
     }
 ```
+#### Route
+And a `Route` may be constructed with
+```csharp
+    public sealed class Route
+    {
+        ...
+        public Route(string pathTemplate) {
+```
+
+## Handlers
