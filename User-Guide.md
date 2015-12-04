@@ -36,12 +36,20 @@ The `Endpoint` is defined as:
     }
 ```
 #### Route
-And a `Route` may be constructed with
+And a `Route` may be constructed with a *pathTemplate pattern*:
 ```csharp
     public sealed class Route
     {
         ...
         public Route(string pathTemplate) {
 ```
+The following pattern forms are currently supported:
+
+1. **Literal match**
+  * `/accounts`
+2. **Path variable capture**
+  * `/products/{id}/transactions`
+3. **Trailing wildcard**
+  * `/files/*`
 
 ## Handlers
